@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>DentalCare</title>
+    <script>
+      // Redirect to the main page with hash
+      var pathSegments = window.location.pathname.split('/');
+      var repoName = 'Dental_Care';
+      var newPath = '/' + repoName + '/#' + window.location.pathname.replace('/' + repoName, '');
+      window.location.href = newPath;
+    </script>
+  </head>
+  <body>
+    <h1>Redirecting...</h1>
+  </body>
+</html>
